@@ -1,7 +1,6 @@
 #!/bin/bash
 set -e
 
-
 print_help() {
     cat <<EOF
 To tag a new release:
